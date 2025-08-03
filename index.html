@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Web Development Task-03</title>
+    
+    <link rel="stylesheet" href="style.css">
+        
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1 class="title">Tic-Tac-Toe</h1>
+            <p class="subtitle">Internship task</p>
+        </div>
+        
+        <div class="game-modes">
+            <button class="mode-btn active" id="pvp-mode">
+                <span>Player vs Player</span>
+            </button>
+            <button class="mode-btn" id="ai-mode">
+                <span>Player vs AI</span>
+            </button>
+        </div>
+        
+        <div class="game-status">
+            <div class="status-text" id="game-info">Player X's turn</div>
+        </div>
+        
+        <div class="game-board" id="game-board">
+            <button class="cell" data-index="0" aria-label="Cell 1"></button>
+            <button class="cell" data-index="1" aria-label="Cell 2"></button>
+            <button class="cell" data-index="2" aria-label="Cell 3"></button>
+            <button class="cell" data-index="3" aria-label="Cell 4"></button>
+            <button class="cell" data-index="4" aria-label="Cell 5"></button>
+            <button class="cell" data-index="5" aria-label="Cell 6"></button>
+            <button class="cell" data-index="6" aria-label="Cell 7"></button>
+            <button class="cell" data-index="7" aria-label="Cell 8"></button>
+            <button class="cell" data-index="8" aria-label="Cell 9"></button>
+        </div>
+        
+        <div class="controls">
+            <button class="reset-btn" id="reset-btn">
+                Reset Game
+            </button>
+        </div>
+        
+        <div class="score-board">
+            <div class="score-item">
+                <div class="score-label">Player X</div>
+                <div class="score-value" id="score-x">0</div>
+            </div>
+            <div class="score-item">
+                <div class="score-label">Draws</div>
+                <div class="score-value" id="score-draw">0</div>
+            </div>
+            <div class="score-item">
+                <div class="score-label" id="score-o-label">Player O</div>
+                <div class="score-value" id="score-o">0</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
